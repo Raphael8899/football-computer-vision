@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+
+# Dataset
+football-players-detection-17/
+
+# Model weights
+*.pt
+
+# Training runs
+runs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Input videos (large files)
+inputvideos/
